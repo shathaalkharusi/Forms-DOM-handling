@@ -10,3 +10,27 @@
 // Choose Sohar, tick the box: "Registered in Sohar".
 
 // your code
+
+const form = document.getElementById("form");
+const select = document.getElementById("city");
+const selectError = document.getElementById("city-error");
+const checkbox = document.getElementById("terms");
+const checkboxError = document.getElementById("terms-error");
+const success = document.getElementById("success");
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  selectError.textContent = "";
+  checkboxError.textContent = "";
+  success.textContent = "";
+
+  if (select.value === "") {
+    selectError.textContent = "Choose a city";
+  }
+  if (!checkbox.checked) {
+    checkboxError.textContent = "Accept the terms";
+  }
+  if (select.value !== "" && checkbox.checked) {
+    success.textContent = "Registered in " + select.value;
+  }
+});
