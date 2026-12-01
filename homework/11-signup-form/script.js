@@ -66,12 +66,12 @@ form.addEventListener("submit", (event) => {
   passwordError.textContent = "";
   success.textContent = "";
 
-  const nameIsValid = checkName();
-  const emailIsValid = checkEmail();
-  const passwordIsValid = checkPassword();
+  const nameCheck = checkName();
+  const emailCheck = checkEmail();
+  const passwordCheck = checkPassword();
 
-  if (nameIsValid && emailIsValid && passwordIsValid) {
-    success.textContent = "Welcome, " + name.value.trim();
+  if (nameCheck && emailCheck && passwordCheck) {
+    success.textContent = `Welcome, ${name.value.trim()}`;
     form.reset();
   }
 });

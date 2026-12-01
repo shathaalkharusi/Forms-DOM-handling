@@ -18,7 +18,7 @@ const success = document.getElementById("success");
 form.addEventListener("submit", (event) => {
   event.preventDefault();
 
-  const emailValue = email.value;
+  const emailValue = email.value.trim();
 
   success.textContent = "";
   error.textContent = "";

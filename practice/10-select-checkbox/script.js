@@ -31,6 +31,6 @@ form.addEventListener("submit", (event) => {
     checkboxError.textContent = "Accept the terms";
   }
   if (select.value !== "" && checkbox.checked) {
-    success.textContent = "Registered in " + select.value;
+    success.textContent = `Registered in ${select.value}`;
   }
 });

@@ -17,5 +17,5 @@ const message = document.getElementById("message");
 form.addEventListener("submit", (event) => {
   event.preventDefault();
 
-  message.textContent = "Thank you, " + input.value;
+  message.textContent = `Thank you, ${ input.value.trim()}`;
 });
